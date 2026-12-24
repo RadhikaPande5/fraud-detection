@@ -103,3 +103,7 @@ pip install -r requirements.txt
 ## Tech stack
 
 Python, pandas, NumPy, scikit-learn, LightGBM, joblib
+
+## License
+
+MIT License. See [LICENSE](LICENSE) for details. The dataset is not included and remains subject to the Kaggle competition rules.
